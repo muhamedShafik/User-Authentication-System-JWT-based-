@@ -1,0 +1,71 @@
+[
+  {
+    "id": "8b14cc86-e5c3-450d-aa3f-143accdd03f4",
+    "name": "Shafi",
+    "email": "shafi@example.com",
+    "password": "$2b$10$8feLZ8XD/wk.RAN8WpJnIuVX.Ms0V3W4.thmnUho4IbQnNUMmPa3O",
+    "age": 22,
+    "createdAt": "2025-10-28T09:09:53.529Z"
+  },
+  {
+    "id": "cb5845ce-b609-4890-b93d-b0d771ae3683",
+    "name": "nafi",
+    "email": "nafikottangad@example.com",
+    "password": "$2b$10$5xS4pyIOau4xZks.XIrz8OfR3MGeJc8ccvtXRcIbSHZRlZZRXjcJe",
+    "age": 22,
+    "createdAt": "2025-10-28T10:07:41.711Z"
+  },
+  {
+    "id": "38db48dd-8ce9-4af6-a4bc-7849141e4f4d",
+    "name": "sreeraj",
+    "email": "sreeraj@example.com",
+    "password": "$2b$10$l971MuvuR7hGJW87xngtFO2eVrOSZhjRNxwaySfL5PliJS8DQGjd.",
+    "createdAt": "2025-10-30T04:20:47.594Z"
+  },
+  {
+    "id": "368897ad-057e-41d8-846f-5702e3039f6b",
+    "name": "shafi",
+    "email": "shafikiii@gmail.com",
+    "password": "$2b$10$bWq5GI.p3f7bXGZZSZdE9.eSF4wp46rlaEatwPGGRiw57X3Puo/My",
+    "createdAt": "2025-10-30T05:29:03.147Z"
+  },
+  {
+    "id": "84d50909-055c-471e-9ecc-d777ad368c90",
+    "name": "javad",
+    "email": "javad@gmail.com",
+    "password": "$2b$10$RXR/DWMH7h0d3xnIF/JO/eP8LffB7r14T03GvWGxIoOqixa4qc/t6",
+    "createdAt": "2025-11-03T06:16:21.100Z"
+  },
+  {
+    "id": "9ee8e304-02bc-482d-aa95-b6be0d9d4090",
+    "name": "sooraj",
+    "email": "soorag@example.com",
+    "password": "$2b$10$ctOq9DAjmTJcmeTZntCCZek/6arDpXX9tlEs3sCTMOmO/JbfupxsO",
+    "age": 22,
+    "createdAt": "2025-11-05T04:19:09.788Z"
+  },
+  {
+    "id": "85bc3e1e-c803-4205-99ed-2ded17a9286f",
+    "name": "souraj",
+    "email": "sourag@example.com",
+    "password": "$2b$10$shcwQ8WF2cXK3Ek41djemeXMqjZ2r8VeWjVOqt6c7Zs5QlZ4z0QZm",
+    "age": 22,
+    "createdAt": "2025-11-05T05:52:17.789Z"
+  },
+  {
+    "id": "4261bef0-9c4c-46cb-875f-142ade2830fc",
+    "name": "shaaafi",
+    "email": "shaafi@example.com",
+    "password": "$2b$10$FCU99M2MEOUb3gNTRqa/Xe2IKIJxgqq1Tni/NsAVSCgcLhhYXxz6e",
+    "age": 22,
+    "createdAt": "2025-11-05T11:28:52.092Z"
+  },
+  {
+    "id": "6f8d2129-23aa-4c0f-8ad2-7ca50216802f",
+    "name": "nafiii",
+    "email": "nafiiiiikottangad@example.com",
+    "password": "$2b$10$M4iLY3omadg/dAI4AF1cJOnNKyYspIuofxzUNOjX1R5bfrqAEM4eC",
+    "age": 22,
+    "createdAt": "2025-11-06T13:46:07.758Z"
+  }
+]
